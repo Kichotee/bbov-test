@@ -125,7 +125,7 @@ const Dashboard = () => {
           {/* <Header /> */}
 
           <div className="lg:grid flex flex-col gap-3 grid-cols-1 lg:grid-rows-auto lg:grid-cols-[3fr_1fr]  w-full justify-between">
-            <div className="border-b w-full">
+            {/* <div className="border-b w-full">
               <div className="flex w-full flex-col pr-4 pt-3 gap-4">
                 <div className="flex w-full  justify-between items-center">
                   <h5 className="font-semibold text-text-main dark:text-neutral-white/80 lg:text-lg ">
@@ -206,12 +206,12 @@ const Dashboard = () => {
                   })}
                 </ul>
               </div>
-            </div>
+            </div> */}
             <div className="col-span-2 py-4">
               <div className="flex flex-col gap-3">
                 <div className="flex w-full text-text-main dark:text-white/80 justify-between items-center">
                   <h5 className="font-semibold text-text-main dark:text-neutral-white/80 ">
-                    Pipelines
+                    Boards
                   </h5>
                   <div className="flex items-center">
                     <Button
