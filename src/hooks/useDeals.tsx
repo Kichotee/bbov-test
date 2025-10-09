@@ -1,7 +1,7 @@
-import { useContext } from "react"
-import { DealContext } from "@/provider/deals-context"
+import { useContext } from "react";
+import { DealContext } from "@/provider/deals-context";
 
-export const useDeals=()=>{
-    const {deals,editDeal,removeDeals, addDeals}= useContext(DealContext);
-    return {deals,editDeal,removeDeals, addDeals}
-}
+export const useDeals = () => {
+  const { projects, editProject, removeProject, addProject } = useContext(DealContext);
+  return { projects, editProject, removeProject, addProject };
+};

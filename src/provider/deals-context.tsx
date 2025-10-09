@@ -2,70 +2,62 @@
 /* eslint-disable no-unused-vars */
 /* eslint-disable react/jsx-no-constructed-context-values */
 import { createContext, useCallback, useState } from "react";
-import { Deals, IChildren } from "@/types";
-export type LeadStatus =
-  | "Lead Generated"
-  | "Contacted"
-  | "Application Submitted"
-  | "Application Under Review"
-  | "Deal Finalized"
-  | "Payment Confirmed"
-  | "Completed"
-  | "Lost";
+import { Projects, IChildren } from "@/types";
 
-interface DealsContextProps {
-  deals: Deals[] | null;
-  addDeals: (deal: Deals) => void;
-  editDeal: (deal: Deals) => void;
-  removeDeals: (deal: Deals) => void;
+
+interface ProjectsContextProps {
+  projects: Projects[] | null;
+  addProject: (deal: Projects) => void;
+  editProject: (deal: Projects) => void;
+  removeProject: (deal: Projects) => void;
 }
 
-export const DealContext = createContext<DealsContextProps>({
-  deals: [],
-  addDeals: (deal: Deals) => {},
-  editDeal: (deal: Deals) => {},
-  removeDeals: (deal: Deals) => {},
+export const DealContext = createContext<ProjectsContextProps>({
+  projects: [],
+  addProject: (deal: Projects) => {},
+  editProject: (deal: Projects) => {},
+  removeProject: (deal: Projects) => {},
 });
 
 export const DealsProvider = ({ children }: IChildren) => {
-  const [deals, setDeals] = useState<Deals[]>(JSON.parse(localStorage.getItem("Deals") as string));
+  const [projects, setProjects] = useState<Projects[]>(JSON.parse(localStorage.getItem("Projects") as string));
 
  
 
-  const pushDeal = (deal: Deals) => {
-    setDeals((prev) => {
+  const pushDeal = (deal: Projects) => {
+    setProjects((prev) => {
       return [deal, ...prev];
     });
-    localStorage.setItem("Deals", JSON.stringify(deals));
+    localStorage.setItem("Projects", JSON.stringify(projects));
   };
-  const removeDeal = (oldDeal: Deals) => {
-    setDeals((prev) => {
-      return deals.filter((deal) => {
+  const removeDeal = (oldDeal: Projects) => {
+    setProjects((prev) => {
+      return projects.filter((deal) => {
         return deal.id !== oldDeal.id;
       });
     });
-    localStorage.setItem("Deals", JSON.stringify(deals));
+    localStorage.setItem("Projects", JSON.stringify(projects));
   };
-  const editDeal = (deal: Deals) => {
-    setDeals((prev) => {
+  const editDeal = (deal: Projects) => {
+    setProjects((prev) => {
       // eslint-disable-next-line array-callback-return
       return prev.map((lead) => {
         // eslint-disable-next-line no-unused-expressions
         return lead.id === deal.id ? deal : lead;
       });
     });
-    localStorage.setItem("Deals", JSON.stringify(deals));
+    localStorage.setItem("Deals", JSON.stringify(projects));
   };
 
   const contextValue = {
-    deals,
-    addDeals: useCallback((deal: Deals) => {
+    projects,
+    addProject: useCallback((deal: Projects) => {
       return pushDeal(deal);
     }, []),
-    removeDeals: useCallback((deal: Deals) => {
+    removeProject: useCallback((deal: Projects) => {
       return removeDeal(deal);
     }, []),
-    editDeal: useCallback((deal: Deals) => {
+    editProject: useCallback((deal: Projects) => {
       return editDeal(deal);
     }, []),
   };

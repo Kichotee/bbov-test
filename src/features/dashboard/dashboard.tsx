@@ -2,24 +2,24 @@
 import React from "react";
 // import Sidebar from "@/layout/sidebar";
 // import ReactApexChart from "react-apexcharts";
-import { BiCalendar, BiCaretDown, BiCaretUp, BiChevronDown } from "react-icons/bi";
+// import { BiCalendar, BiCaretDown, BiCaretUp, BiChevronDown } from "react-icons/bi";
 import { format } from "date-fns";
 import { useLocation, useSearchParams } from "react-router-dom";
 import { Switch } from "@headlessui/react";
-import LineChart from "@/shared/Charts/LineChart";
+// import LineChart from "@/shared/Charts/LineChart";
 import DataTable from "@/shared/Table/DataTable";
 import useTableParams from "@/hooks/use-table-params";
 import { DropDown } from "@/shared/Dropdown/drop-down";
 import BoardContainer from "./components/board-container";
 import Button from "@/shared/Buttons/Button";
 import { useDeals } from "@/hooks/useDeals";
-import { Deals } from "@/types";
+import {  Projects } from "@/types";
 import { ViewDeal } from "./components/view-deal-modal";
 import { EditDealModal } from "./components/edit-deal-modal";
 import { TypeColumns } from "@/shared/Table/tableInterface";
 import { DeleteDealModal } from "./components/delete-modal";
 import { CreateDeal } from "./components/create-deal-modal";
-import { mostFrequent } from "@/utils/highest-frequency";
+// import { mostFrequent } from "@/utils/highest-frequency";
 
 interface ColumnProps {
   label: string | number;
@@ -31,28 +31,9 @@ const Column: React.FC<ColumnProps> = React.memo(({ label, className }: ColumnPr
 
 const Dashboard = () => {
   const location = useLocation();
-  const finances = [
-    {
-      name: "SteelWorks Hotel",
-      amount: "2345",
-      quantity: "245",
-      profit: "credit",
-    },
-    {
-      name: "Jackes",
-      amount: "2345",
-      quantity: "245",
-      profit: "credit",
-    },
-    {
-      name: "SteelWorks Hotel",
-      amount: "2345",
-      quantity: "245",
-      profit: "debit",
-    },
-  ];
+ 
 
-  const columns: TypeColumns<Deals>[] = [
+  const columns: TypeColumns<Projects>[] = [
     {
       dataIndex: "client",
       filter: false,
@@ -108,16 +89,16 @@ const Dashboard = () => {
       },
     },
   ];
-  const { deals } = useDeals();
+  const { projects } = useDeals();
   // const cardArrangement=deals.
   const { tableParams, setTableParams } = useTableParams();
   const [board, setBoard] = React.useState(false);
 
   const [searchParams, setSearchParams] = useSearchParams();
   const currentModal = searchParams.get("action");
-  const clients = deals?.map((data) => {
-    return data.client;
-  });
+  // const clients = projects?.map((data) => {
+  //   return data.client;
+  // });
   return (
     <>
       <div className=" bg-white dark:bg-neutral-black">
@@ -264,11 +245,11 @@ const Dashboard = () => {
                   </div>
                 </div>
                 {board ? (
-                  <BoardContainer cards={deals as Deals[]} />
+                  <BoardContainer cards={projects as Projects[]} />
                 ) : (
-                  <div className=" overflow-x-scroll lg:max-w-[85vw] relative z-10 lg:overflow-x-hidden ">
+                  <div className=" overflow-x-scroll  relative z-10 lg:overflow-x-hidden ">
                     <DataTable
-                      dataSource={deals as Deals[]}
+                      dataSource={projects as Projects[]}
                       columns={columns}
                       tableParams={tableParams}
                       setTableParams={setTableParams}

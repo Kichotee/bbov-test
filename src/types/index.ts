@@ -33,10 +33,10 @@ export interface IModifiedDialog extends IChildren {
   actionSeverity?: "error" | "secondary" | "primary" | "success";
   secActionSeverity?: "error" | "secondary" | "primary" | "success";
 }
-export type OptionType={
-  label:string;
-  value:string;
-}
+export type OptionType = {
+  label: string;
+  value: string;
+};
 
 export interface ISuccessModal {
   open: boolean;
@@ -92,23 +92,20 @@ export interface Meta {
   per_page: number;
   to: number;
   total: number;
+}
+export type LeadStatus = "To Do" | "In Progress" | "Done" | "Blocked";
+export type Tasks={
+  id:string;
+  title:string;
+  stage: LeadStatus;
+
 
 }
-export type LeadStatus =
-  | "Lead Generated"
-  | "Contacted"
-  | "Application Submitted"
-  | "Application Under Review"
-  | "Deal Finalized"
-  | "Payment Confirmed"
-  | "Completed"
-  | "Lost";
-
-export type Deals= {
+export type Projects = {
   id: number;
   client: string;
   product: string;
   created: number;
-  description?:string;
-  stage: LeadStatus;
-}
+  description?: string;
+  tasks:Tasks[];
+};
