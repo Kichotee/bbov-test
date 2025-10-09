@@ -18,9 +18,9 @@ function Layout({ children }: ILayoutProps) {
     // eslint-disable-next-line react/jsx-no-useless-fragment
     <>
       <div className=" w-full flex flex-row">
-          {/* <Sidebar /> */}
+          <Sidebar />
           <div className="flex flex-col flex-1">
-            {/* <Header /> */}
+            <Header />
             <main className="flex-1 md:px-7 main bg-white dark:bg-neutral-black  text-white sm:px-2 px-5 pt-2 h-[calc(100vh-70px)] overflow-y-auto">
               {children}
             </main>

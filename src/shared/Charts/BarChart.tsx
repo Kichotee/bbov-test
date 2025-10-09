@@ -64,7 +64,7 @@ const options: LineProps["options"] = {
 
 const BarChart = () => {
   return (
-    <div className="w-[32rem] min-h-[20rem]">
+    <div className="w-lg min-h-80">
       <Bar data={data} options={options} />
     </div>
   );

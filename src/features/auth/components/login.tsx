@@ -42,7 +42,7 @@ export const Login = () => {
       {/* {errors && <Alert severity="error" message="Invalid Credentials"/>}
       {isSubmitSuccessful && <Alert severity="success" message=""/>} */}
       <div className="rounded-md mb-4">
-        <img src="/qataloog-white.png" alt="" className="w-1/4 md:w-[12rem]" />
+        <img src="/qataloog-white.png" alt="" className="w-1/4 md:w-48" />
       </div>
       <div className="bg-white min-w-[35%] py-12 rounded-xl">
         <div className="px-12 flex flex-col gap-4">

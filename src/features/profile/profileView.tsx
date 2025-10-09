@@ -17,21 +17,21 @@ const ProfileView = () => {
   
   return (
     <div className="text-text-main dark:text-white/70">
-      <div className="flex flex-col gap-[0.625rem]">
+      <div className="flex flex-col gap-2.5">
         <h2 className="text-[2rem] font-bold leading-[2.40rem]">My Profile</h2>
         {/* <p className="font-light leading-[1.20rem]">Lorem ipsum dolor sit amet consectetur.</p> */}
       </div>
-      <div className="flex flex-col mt-[21px] rounded-[1rem]  bg-white gap-[2.25rem] lg:p-[2.125rem]  ">
-        <div className="lg:p-[1.5rem] p-4 border border-[#c7c7c7]/30 rounded-[1.5rem] flex flex-wrap lg:flex-nowrap gap-y-4 justify-between items-center">
+      <div className="flex flex-col mt-[21px] rounded-2xl  bg-white gap-9 lg:p-8.5  ">
+        <div className="lg:p-6 p-4 border border-[#c7c7c7]/30 rounded-3xl flex flex-wrap lg:flex-nowrap gap-y-4 justify-between items-center">
           <div className="flex gap-[12px]">
             <img src={user.image} className="w-[80px] h-[80px] object-cover rounded-full" alt="" />
             <div className="flex flex-col gap-3">
               <h2 className="font-bold lg:text-[2rem] text-xl leading-[2.40rem]">{user.name}</h2>
               <ul className="flex gap-2">
-                <li className="bg-[#E68C3F1A] rounded-[8px] py-[0.375rem] px-[0.625rem] text-xs lg:text-[0.875rem] leading-[14.4px]">
+                <li className="bg-[#E68C3F1A] rounded-[8px] py-1.5 px-2.5 text-xs lg:text-[0.875rem] leading-[14.4px]">
                   {user.occupation}
                 </li>
-                <li className="bg-[#E68C3F1A] rounded-[8px] py-[0.375rem] px-[0.625rem] text-xs lg:text-[0.875rem] leading-[14.4px]">
+                <li className="bg-[#E68C3F1A] rounded-[8px] py-1.5 px-2.5 text-xs lg:text-[0.875rem] leading-[14.4px]">
                   {user.location}
                 </li>
               </ul>
@@ -63,9 +63,9 @@ const ProfileView = () => {
             </Button>
           </Link>
         </div>
-        <div className="p-[1.5rem] border border-[#c7c7c7]/30 rounded-[1.5rem] flex  flex-col gap-[32px]">
-          <h2 className="text-xl leading-[1.5rem]">Personal Information</h2>
-          <div className="flex flex-col gap-[2rem]">
+        <div className="p-6 border border-[#c7c7c7]/30 rounded-3xl flex  flex-col gap-[32px]">
+          <h2 className="text-xl leading-6">Personal Information</h2>
+          <div className="flex flex-col gap-8">
             <table className="[&>th]:font-normal text-left  max-w-[538px]   [&>td]:font-bold">
               <th className="">
                 {" "}
@@ -85,7 +85,7 @@ const ProfileView = () => {
               </th>
               <tbody className="pt-3">
                 <p className="my-2"></p>
-                <tr className="[&>*]:font-bold ">
+                <tr className="*:font-bold ">
                   <td>{user.name}</td>
                   <td>{user.email}</td>
                   <td>{user.phone}</td>
@@ -93,7 +93,7 @@ const ProfileView = () => {
                 </tr>
               </tbody>
             </table>
-            <div className="grid lg:grid-cols-2 gap-x-[2rem] gap-y-[13px]  max-w-[891px]">
+            <div className="grid lg:grid-cols-2 gap-x-8 gap-y-[13px]  max-w-[891px]">
               <div className="">
                 <h2>Bio</h2>
               </div>
@@ -117,7 +117,7 @@ const ProfileView = () => {
             </div>
           </div>
         </div>
-        {/* <div className="p-[1.5rem] border border-[#c7c7c7]/30 rounded-[1.5rem] flex  flex-col gap-[32px]">
+        {/* <div className="p-6 border border-[#c7c7c7]/30 rounded-3xl flex  flex-col gap-[32px]">
           Payment Information
         </div> */}
       </div>

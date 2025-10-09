@@ -61,7 +61,7 @@ const Alert = React.forwardRef<HTMLDivElement, IAlertProps>((props, ref) => {
       leaveTo="opacity-0 x-90"
     >
       <div
-        className={` px-4 py-3 rounded-md flex gap-1 min-w-[200px] border absolute z-[5000] top-4 right-8 justify-end items-center
+        className={` px-4 py-3 rounded-md flex gap-1 min-w-[200px] border absolute z-5000 top-4 right-8 justify-end items-center
        ${getAlertColour().bg}  ${getAlertColour().color}`}
         role="alert"
         ref={ref}

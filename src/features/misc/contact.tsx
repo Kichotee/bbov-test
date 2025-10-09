@@ -130,13 +130,13 @@ const Contacts = () => {
   return (
     <div className="">
       <LandingHeader />
-      <div className="pb-24 md:pl-[6.8rem] md:pr-[6rem] pl-[1.5rem] pr-[1.5rem] ">
-        <div className="flex flex-col items-center md:py-24 py-8 gap-[0.5rem] md:gap-[0.75rem]">
+      <div className="pb-24 md:pl-[6.8rem] md:pr-24 pl-6 pr-6 ">
+        <div className="flex flex-col items-center md:py-24 py-8 gap-2 md:gap-3">
           <p className="text-brand-primary">Contact Us</p>
-          <p className="md:text-[3rem] text-[1.5rem] text leading-[3.75rem]">
+          <p className="md:text-[3rem] text-[1.5rem] text leading-15">
             We&apos;d love to hear from you
           </p>
-          <p className="small-header-text  md:pt-[0.75rem] text-text-sub">
+          <p className="small-header-text  md:pt-3 text-text-sub">
             Our friendly team is always here to chat.
           </p>
         </div>
@@ -159,12 +159,12 @@ const Contacts = () => {
           })}
         </div>
         <div className="py-16 md:py-24">
-          <div className="flex flex-col items-center  md:gap-[0.75rem]">
+          <div className="flex flex-col items-center  md:gap-3">
             <p className="text-brand-primary">Contact Us</p>
-            <p className="md:text-[3rem] text-[1.5rem] text leading-[2.75rem] md:[leading-[2.75rem]">
+            <p className="md:text-[3rem] text-[1.5rem] text leading-11 md:[leading-[2.75rem]">
               Get in touch
             </p>
-            <p className="small-header-text  md:pt-[0.75rem] text-text-sub">
+            <p className="small-header-text  md:pt-3 text-text-sub">
               We'd love to hear from you
             </p>
           </div>
@@ -179,7 +179,7 @@ const Contacts = () => {
                 <label htmlFor="">Email</label>
                 <input
                   placeholder="you@company.com"
-                  className="border placeholder:text-neutral-bodyText border-border-primary py-2"
+                  className="border placeholder:text-neutral-body-text border-border-primary py-2"
                   type="text"
                 />
               </div>
@@ -189,7 +189,7 @@ const Contacts = () => {
                 </label>
                 <input
                   placeholder="+1 (555) 000-0000"
-                  className=" px-4 rounded-md border placeholder:text-neutral-bodyText border-border-primary py-2"
+                  className=" px-4 rounded-md border placeholder:text-neutral-body-text border-border-primary py-2"
                   type="number"
                 />
               </div>
@@ -200,7 +200,7 @@ const Contacts = () => {
                 <textarea
                   rows={6}
                   placeholder="Your message"
-                  className=" px-4 rounded-md border placeholder:text-neutral-bodyText border-border-primary py-2"
+                  className=" px-4 rounded-md border placeholder:text-neutral-body-text border-border-primary py-2"
                 />
               </div>
               <div className="flex gap-2 ">

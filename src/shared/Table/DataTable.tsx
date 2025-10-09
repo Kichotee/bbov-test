@@ -182,7 +182,7 @@ const DataTable = <TField extends ITableContraint>(props: IDataTable<TField>) =>
       <div className="flex flex-col">
         <div className="">
           <div className="inline-block min-w-full relative z-10 ">
-            <div className="shadow rounded-lg">
+            <div className="shadow-sm rounded-lg">
               <TableContainer>
                 <Table className=" relative">
                   <EnhancedTableHead

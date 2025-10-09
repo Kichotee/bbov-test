@@ -25,7 +25,7 @@ const Header = () => {
         </span>
         <input
           type="search"
-          className="border-none dark:bg-neutral-black  border-border-primary min-w-[45%] py-2  !outline-none px-3 placeholder:dark:text-white/80"
+          className="border-none dark:bg-neutral-black  border-border-primary min-w-[45%] py-2  outline-hidden! px-3 placeholder:dark:text-white/80"
           placeholder="What are you looking for?"
         />
         <div className="flex gap-3 items-center text-text-sub">
@@ -37,7 +37,7 @@ const Header = () => {
         </div>
       </div>
      { <div className={`fixed  top-0 left-0 z-50 -translate-x-[100vw] duration-200 ${sidebarOpen && "translate-x-[0] mobile-nav "} min-h-[120vh]`}>
-        <aside className="sticky top-0 left-0 border-b shadow-md  z-[100]   h-[100vh] bg-white dark:bg-neutral-black   w-[100vw] p-3 flex flex-col pl-8   items-start transition-all  duration-300">
+        <aside className="sticky top-0 left-0 border-b shadow-md  z-100   h-screen bg-white dark:bg-neutral-black   w-screen p-3 flex flex-col pl-8   items-start transition-all  duration-300">
           <div className="flex items-center  w-full justify-between gap-2 px-1 py-4  ">
             <h4 className="text-text-main font-semibold dark:text-white/80">Axis Travels</h4>
             <button onClick={()=>{
@@ -45,7 +45,7 @@ const Header = () => {
             }}>
               <BiXCircle size={24} className="text-text-main"/>
             </button>
-            {/* <img src="/qataloog.png" className="w-1/4 md:w-[10rem]" alt="" /> */}
+            {/* <img src="/qataloog.png" className="w-1/4 md:w-40" alt="" /> */}
           </div>
           <div className="py-8 w-full border-b ">
             <h4 className="px-3.5 text-xs pb-3 dark:text-white/80 text-text-sub uppercase">Menu</h4>

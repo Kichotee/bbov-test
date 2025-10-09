@@ -26,17 +26,17 @@ const ProfileEdit = () => {
   });
   return (
     <div className="pt-4 text-text-main dark:text-white/70">
-      <div className="flex text-text-main dark:text-white/70 flex-col w-full gap-[0.625rem]">
+      <div className="flex text-text-main dark:text-white/70 flex-col w-full gap-2.5">
         <h2 className="text-[2rem] font-bold leading-[2.40rem]">My Profile</h2>
         <p className="font-light leading-[1.20rem]">Edit Your Profile</p>
       </div>
-      <div className="flex flex-col mt-[21px] rounded-[1rem] dark:bg-neutral-black  bg-white gap-[2.25rem] p-6 lg:p-[2.125rem]  ">
-        <div className="lg:p-[1.5rem] border-b border-[#EBEBEB] rounded-[1.5rem] flex  flex-col gap-[32px]">
+      <div className="flex flex-col mt-[21px] rounded-2xl dark:bg-neutral-black  bg-white gap-9 p-6 lg:p-8.5  ">
+        <div className="lg:p-6 border-b border-[#EBEBEB] rounded-3xl flex  flex-col gap-[32px]">
           <div className="flex max-w-[414px] items-center justify-between">
             <div className="flex flex-col gap-3">
-              <h2 className="text-xl leading-[1.5rem] font-bold">Avatar</h2>
+              <h2 className="text-xl leading-6 font-bold">Avatar</h2>
               <p className="text-sm leading-[0.9rem]">Edit your Profile picture</p>
-              <Button className="!max-w-max gap-2 flex" themeColor="main" variant="contained">
+              <Button className="max-w-max! gap-2 flex" themeColor="main" variant="contained">
                 <p className="text-[10.96px] leading-[0.825rem]">Edit</p>
                 <svg
                   width="12.33"
@@ -67,12 +67,12 @@ const ProfileEdit = () => {
             />
           </div>
         </div>
-        <div className="lg:p-[1.5rem] w-full border-b border-[#EBEBEB] rounded-[1.5rem] flex  flex-col gap-[32px]">
+        <div className="lg:p-6 w-full border-b border-[#EBEBEB] rounded-3xl flex  flex-col gap-[32px]">
           <div className="flex flex-wrap lg:flex-nowrap items-start justify-between">
             <div className="flex flex-col gap-3">
-              <h2 className="text-xl leading-[1.5rem] font-bold">Personal Information</h2>
+              <h2 className="text-xl leading-6 font-bold">Personal Information</h2>
               <p className="text-sm  leading-[0.9rem]">Edit your Personal Information</p>
-              <Button className="!max-w-max gap-2 flex" themeColor="main" variant="contained">
+              <Button className="max-w-max! gap-2 flex" themeColor="main" variant="contained">
                 <p className="text-[10.96px] leading-[0.825rem]">Edit</p>
                 <svg
                   width="12.33"
@@ -96,7 +96,7 @@ const ProfileEdit = () => {
                 </svg>
               </Button>
             </div>
-            <div className="lg:w-[69.9%] w-full flex flex-col gap-[1.5rem]">
+            <div className="lg:w-[69.9%] w-full flex flex-col gap-6">
               <ControlledOutlineInput
                 startAdornment={<PiUser />}
                 fullWidth
@@ -133,12 +133,12 @@ const ProfileEdit = () => {
               <textarea
                 rows={3.5}
                 placeholder="Bio"
-                className="border rounded-lg py-[0.5rem] px-[1.25rem] border-border-primary"
+                className="border rounded-lg py-2 px-5 border-border-primary"
               />
               <textarea
                 rows={3.5}
                 placeholder="About your company"
-                className="border rounded-lg py-[0.5rem] px-[1.25rem] border-border-primary"
+                className="border rounded-lg py-2 px-5 border-border-primary"
               />
             </div>
           </div>

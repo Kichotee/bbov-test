@@ -110,7 +110,7 @@ const options: LineProps["options"] = {
 
 const LineChart = () => {
   return (
-    <div className="w-[100%]  h-[15rem]">
+    <div className="w-full  h-60">
       <Line data={data} options={options} width="100%" />
     </div>
   );

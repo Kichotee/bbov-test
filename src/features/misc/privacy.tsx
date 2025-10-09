@@ -17,7 +17,7 @@ const Privacy = () => {
         <div className="mt-2">
           <h1 className="font-sans text-4xl font-semibold  md:text-5xl">Qataloog Privacy Policy</h1>
         </div>
-        <div className="w-96 md:w-[80rem]">
+        <div className="w-96 md:w-7xl">
           <p className="text-lg md:text-xl">
             We ask that you read this privacy notice carefully as it contains important information
             on who we are, how and why we collect, store, use, and share personal information, your
@@ -28,7 +28,7 @@ const Privacy = () => {
       </div>
 
       <div className="w-auto flex flex-col items-center gap-8 mt-6 md:w-auto lg:w-auto">
-        <div className="w-96 mx-auto flex flex-col items-start font-sans md:w-[80rem]">
+        <div className="w-96 mx-auto flex flex-col items-start font-sans md:w-7xl">
           <div>
             <h1 className="text-xl font-semibold mb-4 md:text-3xl">Purpose</h1>
 

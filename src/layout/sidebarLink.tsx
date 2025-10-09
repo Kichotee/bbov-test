@@ -49,7 +49,7 @@ function SidebarLink({ link }: ISidebarProps) {
       className={` ${
         pathname === link.path
           ? " bg-brand-primary/10 text-brand-primary dark:border-white dark:text-white/80 border rounded-md  "
-          : `text-text-sub  dark:text-white/80 rounded hover:bg-grey-100/10`
+          : `text-text-sub  dark:text-white/80 rounded-sm hover:bg-grey-100/10`
       }    flex items-center  gap-4  duration-200   pl-8 py-2 text-[14px] leading-[150%] `}
     >
       <span className="">{link.icon}</span>

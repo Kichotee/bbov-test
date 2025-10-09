@@ -64,7 +64,7 @@ const LanguageSwitcher = () => {
           </button>
         </Menu.Button>
         <Transition
-          className="absolute top-2  bg-white -right-24 duration-300 gap-4 z-[200000]"
+          className="absolute top-2  bg-white -right-24 duration-300 gap-4 z-200000"
           enter="transition duration-100 ease-out"
           enterFrom="transform scale-95 opacity-0"
           enterTo="transform scale-100 opacity-100"

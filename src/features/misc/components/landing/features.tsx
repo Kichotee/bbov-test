@@ -31,11 +31,11 @@ const LibraryFeatures = () => {
     {},
   ];
   return (
-    <div className="pt-[6rem] flex flex-col px-8 items-center ">
-      <h3 className="nd:max-w-[48rem] md:text-[1.875rem] text-xl font-semibold md:leading-[2.5rem] text-center">
+    <div className="pt-24 flex flex-col px-8 items-center ">
+      <h3 className="nd:max-w-[48rem] md:text-[1.875rem] text-xl font-semibold md:leading-10 text-center">
         {t("features_header")}
       </h3>
-      <div className=" max-w-[80rem] md:mt-[4rem] mt-8 md:px-[2rem] gap-[4rem] flex flex-row ">
+      <div className=" max-w-7xl md:mt-16 mt-8 md:px-8 gap-16 flex flex-row ">
         <ul className={`"basis-1/2 mt-4 h-max" `}>
           {textImageData.map((data, index) => (
             <li key={(data.text?.length as number) + 1}>
@@ -48,7 +48,7 @@ const LibraryFeatures = () => {
                 }`}
               >
                 <h4 className="leading-[2em] text-[1.25rem] font-semibold ">{data.heading}</h4>
-                <p className="text-[1rem] text-text-sub max-w-[32rem] leading-[1.625rem]">
+                <p className="text-[1rem] text-text-sub max-w-lg leading-6.5">
                   {data.text}
                 </p>
               </button>
@@ -59,8 +59,8 @@ const LibraryFeatures = () => {
           <img
             src={textImageData[imageState].imageLink}
             alt=""
-            className={`"max-w-[32rem]" ${
-              imageState === 3 ? "translate-x-[6rem] w-full right-0" : ""
+            className={`"max-w-lg" ${
+              imageState === 3 ? "translate-x-24 w-full right-0" : ""
             } `}
           />
         </div>

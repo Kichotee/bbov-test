@@ -29,7 +29,7 @@ const CustonmDropDown = ({ buttonText, children, buttonStyle }: DropDownProps) =
       </Menu.Button>
       <Menu.Items className="flex flex-col gap-4 pt-2 ">
         <Menu.Item as="div">{children}</Menu.Item>
-        <p className="bg-white z-[200]">
+        <p className="bg-white z-200">
           Please Send CV and cover letter to{" "}
           <a
             target="_blank"
@@ -76,7 +76,7 @@ const Careers = () => {
     <div className="">
       <LandingHeader />
       <div className="duration-300 default-spacing flex flex-col md:gap-6 gap-4 items-center">
-        <small className="bg-brand-primary/50 px-2 font-semibold py-1 rounded">Careers</small>
+        <small className="bg-brand-primary/50 px-2 font-semibold py-1 rounded-sm">Careers</small>
 
         <h2 className="common-text">Join The Dream Team</h2>
         <p className="small-header-text text-sub">
@@ -95,7 +95,7 @@ const Careers = () => {
           <a href="#openings">See current Openings</a>
         </Button>
       </div>
-      <div className="md:py-24 md:px-24 px-8 py-12 text-center flex flex-col grid-cols-2 gap-4  bg-neutral-greyBg">
+      <div className="md:py-24 md:px-24 px-8 py-12 text-center flex flex-col grid-cols-2 gap-4  bg-neutral-grey-bg">
         <div className="py-6">
           <h4 className="common-text mb-4">Why Qataloog?</h4>
           <p className="leading-8 ">
@@ -110,7 +110,7 @@ const Careers = () => {
         <div className=" grid grid-cols-3 flex-row pt-6 flex-wrap gap-8 text-left">
           {qataloogValues.map((data) => {
             return (
-              <div className="flex flex-col rounded-xl duration-200 cursor-pointer hover:outline-brand-primary hover:outline-1 hover:outline bg-white shadow-md px-6 py-4  gap-5">
+              <div className="flex flex-col rounded-xl duration-200 cursor-pointer hover:outline-brand-primary hover:outline-1 hover:outline-solid bg-white shadow-md px-6 py-4  gap-5">
                 <div className="flex basis-1/3 items-center gap-4 justify-start">
                   <div className="bg-green-100  w-6 h-6 grid place-items-center rounded-full">
                     <FaCheck />

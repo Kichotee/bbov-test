@@ -15,9 +15,9 @@ const Teachers = () => {
       {/* Hero container */}
       <section className="w-auto flex flex-col items-center gap-8     md:w-auto lg:w-auto">
         <div className="flex flex-col items-center gap-12 self-stretch">
-          <div className="flex flex-col items-center gap-6 w-96 md:w-[60rem]">
+          <div className="flex flex-col items-center gap-6 w-96 md:w-240">
             <div className="flex flex-col items-center justify-center gap-4 self-stretch">
-              <h1 className="pt-24 text-center font-sans leading-10 flex flex-col self-stretch text-3xl font-semibold md:text-6xl md:leading-[5rem]">
+              <h1 className="pt-24 text-center font-sans leading-10 flex flex-col self-stretch text-3xl font-semibold md:text-6xl md:leading-20">
                 {t("Teachers-heading")}
               </h1>
               <div className="flex flex-col font-sans text-lg items-center font-medium   md:text-xl md:font-normal">
@@ -30,7 +30,7 @@ const Teachers = () => {
             <Button
               variant="contained"
               themeColor="main"
-              className="font-medium text-white flex w-[12rem] mt-4"
+              className="font-medium text-white flex w-48 mt-4"
             >
               {t("Teachers-heading-cta")}
             </Button>
@@ -48,16 +48,16 @@ const Teachers = () => {
           <img
             src="/screenMockup.png"
             alt=""
-            className="w-96 -mt-[11.2rem]  md:w-[48rem] md:-mt-[22.4rem]"
+            className="w-96 -mt-[11.2rem]  md:w-3xl md:-mt-[22.4rem]"
           />
         </div>
       </section>
 
       <section className="w-auto flex flex-col items-center gap-8 pt-8 mt-14     md:w-auto lg:w-auto">
         <div className="flex flex-col items-center gap-12 self-stretch">
-          <div className="flex flex-col items-center gap-6 w-96 md:w-[60rem]">
+          <div className="flex flex-col items-center gap-6 w-96 md:w-240">
             <div className="flex flex-col items-center justify-center gap-4 self-stretch">
-              <h1 className="text-center font-sans leading-10 flex flex-col self-stretch text-xl font-semibold md:text-6xl md:leading-[5rem]">
+              <h1 className="text-center font-sans leading-10 flex flex-col self-stretch text-xl font-semibold md:text-6xl md:leading-20">
                 {t("Teachers-hero-heading")}
               </h1>
               <div className="flex flex-col font-sans text-lg items-center font-medium   md:text-xl md:font-normal">
@@ -73,7 +73,7 @@ const Teachers = () => {
         </div>
         {/*container div */}
 
-        <div className="flex flex-col items-center w-96 md:flex md:flex-row md:w-[80rem] md:m-auto">
+        <div className="flex flex-col items-center w-96 md:flex md:flex-row md:w-7xl md:m-auto">
           {/*text div */}
           <div className="flex flex-col items-center justify-center md:items-start">
             <img
@@ -91,7 +91,7 @@ const Teachers = () => {
 
           {/*image div */}
           <div>
-            <div className="mt-6 md:w-[30rem]">
+            <div className="mt-6 md:w-120">
               <img
                 src="/yellow1.png"
                 alt=""
@@ -101,7 +101,7 @@ const Teachers = () => {
           </div>
         </div>
 
-        <div className="flex flex-col items-center w-96 md:flex md:flex-row-reverse md:gap-20 md:w-[80rem] md:m-auto">
+        <div className="flex flex-col items-center w-96 md:flex md:flex-row-reverse md:gap-20 md:w-7xl md:m-auto">
           {/*text div */}
           <div className="flex flex-col items-center justify-center md:items-start">
             <img
@@ -121,7 +121,7 @@ const Teachers = () => {
 
           {/*image div */}
           <div>
-            <div className="mt-6 md:w-[30rem]">
+            <div className="mt-6 md:w-120">
               <img
                 src="/green1.png"
                 alt=""
@@ -131,7 +131,7 @@ const Teachers = () => {
           </div>
         </div>
 
-        <div className="flex flex-col items-center w-96 md:flex md:flex-row md:w-[80rem] md:m-auto">
+        <div className="flex flex-col items-center w-96 md:flex md:flex-row md:w-7xl md:m-auto">
           {/*text div */}
           <div className="flex flex-col items-center justify-center md:items-start">
             <img
@@ -151,7 +151,7 @@ const Teachers = () => {
 
           {/*image div */}
           <div>
-            <div className="mt-6 md:w-[30rem]">
+            <div className="mt-6 md:w-120">
               <img
                 src="/blue1.png"
                 alt=""
@@ -163,7 +163,7 @@ const Teachers = () => {
       </section>
 
       <section className="w-auto flex flex-col items-center gap-8 pt-8 mt-20  md:w-auto lg:w-auto">
-        <div className="flex flex-col items-start w-96 gap-8 font-sans  md:w-[80rem]">
+        <div className="flex flex-col items-start w-96 gap-8 font-sans  md:w-7xl">
           <div>
             <h2 className="text-xl font-semibold md:leading-10 md:text-3xl">
               {t("Effect-teach")}
@@ -177,7 +177,7 @@ const Teachers = () => {
         </div>
 
         {/* Do the grid on the div below */}
-        <div className="flex flex-col items-start w-96 gap-8 font-sans md:w-[80rem] md:flex md:flex-row">
+        <div className="flex flex-col items-start w-96 gap-8 font-sans md:w-7xl md:flex md:flex-row">
           {/*text div */}
           <div className="flex flex-col items-center md:grid md:grid-rows-2 md:grid-flow-col md:gap-6 md:items-start">
             <div className="flex flex-col items-center mt-4 md:flex md:items-start">
@@ -211,7 +211,7 @@ const Teachers = () => {
           </div>
 
           {/*image div */}
-          <div className="md:mt-20 md:-mr-72 md:w-[200rem]">
+          <div className="md:mt-20 md:-mr-72 md:w-800">
             <img
               src="/screenMockup.png"
               alt=""

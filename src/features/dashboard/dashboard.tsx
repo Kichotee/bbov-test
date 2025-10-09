@@ -26,7 +26,7 @@ interface ColumnProps {
   className?: string | string[];
 }
 const Column: React.FC<ColumnProps> = React.memo(({ label, className }: ColumnProps) => {
-  return <p className={`text-sm text-neutral-bodyText py-4 ${className}`}>{label}</p>;
+  return <p className={`text-sm text-neutral-body-text py-4 ${className}`}>{label}</p>;
 });
 
 const Dashboard = () => {
@@ -112,9 +112,9 @@ const Dashboard = () => {
                   <h5 className="font-semibold text-text-main dark:text-neutral-white/80 lg:text-lg ">
                     Clients
                   </h5>
-                  <p className="text-xs dark:text-white/80 text-neutral-bodyText">View all</p>
+                  <p className="text-xs dark:text-white/80 text-neutral-body-text">View all</p>
                 </div>
-                <div className="flex flex-wrap justify-between dark:text-white/90 text-neutral-bodyText items-center">
+                <div className="flex flex-wrap justify-between dark:text-white/90 text-neutral-body-text items-center">
                   <div className="flex gap-2 items-center">
                     <div className="flex lg:text-sm text-xs items-center gap-3">
                       <BiCalendar />
@@ -144,11 +144,11 @@ const Dashboard = () => {
             <div className="lg:border border-b px-4 py-3">
               <div className="flex flex-col gap-4">
                 <div className="flex w-full justify-between items-center">
-                  <h5 className="font-semibold text-text-main dark:text-text-offWhite/80 ">Recent Finances</h5>
-                  <p className="text-xs text-neutral-bodyText">View all</p>
+                  <h5 className="font-semibold text-text-main dark:text-text-off-white/80 ">Recent Finances</h5>
+                  <p className="text-xs text-neutral-body-text">View all</p>
                 </div>
                 <div className="bg-[#ddd]/20  p-1.5 flex gap-6  rounded-lg ">
-                  <div className="rounded-full w-14 h-14 bg-gradient-to-l flex justify-center items-center  from-purple-800 to-blue-900 ">
+                  <div className="rounded-full w-14 h-14 bg-linear-to-l flex justify-center items-center  from-purple-800 to-blue-900 ">
                     <div className="w-12 grid  text-text-main dark:bg-gray-500 dark:text-white/80 place-items-center h-12 rounded-full bg-white">
                       <p className="font-medium">
                         32<sup>%</sup>
@@ -219,14 +219,14 @@ const Dashboard = () => {
                           return setBoard(!board);
                         }}
                         className={`${
-                          board ? "bg-slate-200 shadow   border-transparent" : "bg-slate-300"
+                          board ? "bg-slate-200 shadow-sm   border-transparent" : "bg-slate-300"
                         }
-                            relative inline-flex h-[22px] w-[44px] shrink-0  inset-0 cursor-pointer rounded-full border-2  transition-colors duration-200 ease-in-out focus:outline-none focus-visible:ring-2  focus-visible:ring-white/75`}
+                            relative inline-flex h-[22px] w-[44px] shrink-0  inset-0 cursor-pointer rounded-full border-2  transition-colors duration-200 ease-in-out focus:outline-hidden focus-visible:ring-2  focus-visible:ring-white/75`}
                       >
                         <span
                           aria-hidden="true"
                           className={`${
-                            board ? "translate-x-5 bg-white" : "translate-x-0.5 border shadow-sm"
+                            board ? "translate-x-5 bg-white" : "translate-x-0.5 border shadow-xs"
                           }
                                 pointer-events-none grid grid-cols-1 grid-rows-1 relative place-items-center bg-white h-[18px] w-[18px] transform rounded-full  shadow-lg ring-0 transition duration-200 ease-in-out`}
                         />

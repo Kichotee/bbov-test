@@ -8,7 +8,7 @@ export const SelectItems = React.forwardRef<HTMLOptionElement, SelectItemProps>(
         value={value}
         ref={ref}
         onChange={onChange}
-        className={`${className} text-sm min-h-[auto] bg-neutral-white hover:bg-brand-primary py-5 h-10 focus:bg-border-primary`}
+        className={`${className} text-sm min-h-auto bg-neutral-white hover:bg-brand-primary py-5 h-10 focus:bg-border-primary`}
       >
         {children}
       </option>

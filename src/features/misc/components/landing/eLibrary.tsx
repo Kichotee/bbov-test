@@ -5,15 +5,15 @@ import Button from "@/shared/Buttons/Button";
 const LandingELibrary = () => {
   const { t } = useTranslation();
   return (
-    <div className="text-center pt-[6rem] flex flex-col px-12 md:px-0 items-center text-text-blue">
+    <div className="text-center pt-24 flex flex-col px-12 md:px-0 items-center text-text-blue">
       <div className="">
-        <p className="md:text-[3rem] text-[2rem] font-semibold md:leading-[3.75rem] tracking-[-0.06em] ">
+        <p className="md:text-[3rem] text-[2rem] font-semibold md:leading-15 tracking-[-0.06em] ">
           {t("Interactive-eLibrary")}
         </p>
-        <p className="md:pt-[1.25rem] pt-3 md:text-[1.25rem] font-medium md:font-semibold max-w-[48rem] text-[#475467]">
+        <p className="md:pt-5 pt-3 md:text-[1.25rem] font-medium md:font-semibold max-w-3xl text-[#475467]">
           {t("library_sub_text")}
         </p>
-        <Button variant="contained" themeColor="main" className="md:mt-[3rem] mt-6 py-4">
+        <Button variant="contained" themeColor="main" className="md:mt-12 mt-6 py-4">
           {t("Start_free_Trial")}
         </Button>
       </div>

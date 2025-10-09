@@ -25,15 +25,15 @@ const ThemeToggle = () => {
       checked={enabled == "theme-dark"}
       onChange={handleChange}
       className={`${
-        enabled == "theme-light" ? "bg-slate-200 shadow   border-transparent" : "bg-slate-600"
+        enabled == "theme-light" ? "bg-slate-200 shadow-sm   border-transparent" : "bg-slate-600"
       }
-          relative inline-flex h-[22px] w-[44px] shrink-0  inset-0 cursor-pointer rounded-full border-2  transition-colors duration-200 ease-in-out focus:outline-none focus-visible:ring-2  focus-visible:ring-white/75`}
+          relative inline-flex h-[22px] w-[44px] shrink-0  inset-0 cursor-pointer rounded-full border-2  transition-colors duration-200 ease-in-out focus:outline-hidden focus-visible:ring-2  focus-visible:ring-white/75`}
     >
       <span className="sr-only">Use setting</span>
       <span
         aria-hidden="true"
         className={`${
-          enabled == "theme-light" ? "translate-x-5 bg-white" : "translate-x-0.5 border shadow-sm"
+          enabled == "theme-light" ? "translate-x-5 bg-white" : "translate-x-0.5 border shadow-xs"
         }
             pointer-events-none grid grid-cols-1 grid-rows-1 relative place-items-center bg-white h-[18px] w-[18px] transform rounded-full  shadow-lg ring-0 transition duration-200 ease-in-out`}
       >

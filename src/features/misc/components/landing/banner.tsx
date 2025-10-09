@@ -2,9 +2,9 @@ import React from "react";
 export const LandingBanner = () => {
   return (
     <div className="">
-      <div className="bg-brand-tertiary md:pl-[7.1rem]  md:pr-24 py-8 px-8 md:py-[6rem]">
-        <div className="flex gap-[0.5625rem] items-center text-white justify-center">
-          <p className="text-text-offWhite leading-[2.75rem] tracking-[-0.045rem] md:text-[2.25rem]">
+      <div className="bg-brand-tertiary md:pl-[7.1rem]  md:pr-24 py-8 px-8 md:py-24">
+        <div className="flex gap-2.25 items-center text-white justify-center">
+          <p className="text-text-off-white leading-11 tracking-[-0.045rem] md:text-[2.25rem]">
             video content from
           </p>
           <img

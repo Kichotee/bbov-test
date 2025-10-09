@@ -3,11 +3,11 @@ import Button from "@/shared/Buttons/Button";
 
 const LandingMac = () => {
   return (
-    <div className=" py-[6rem] px-8 flex flex-col  items-center text-text-blue">
-      <div className="flex relative flex-col-reverse md:flex-row items-center gap-[4rem]">
+    <div className=" py-24 px-8 flex flex-col  items-center text-text-blue">
+      <div className="flex relative flex-col-reverse md:flex-row items-center gap-16">
         <div className="">
           <img alt="" src="/mac_mockup.png" />
-          <div className="absolute md:top-8 md:-right-0 md:bottom-0 md:-translate-0 bottom-24 -right-1/3 md:left-1/2 -translate-x-[5rem]">
+          <div className="absolute md:top-8 md:-right-0 md:bottom-0 md:-translate-0 bottom-24 -right-1/3 md:left-1/2 -translate-x-20">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="120"
@@ -23,11 +23,11 @@ const LandingMac = () => {
           </div>
         </div>
         <div className="flex flex-col gap-5">
-          <p className="md:text-[3rem] text-2xl  text-text-blue  font-semibold md:leading-[3.75rem] tracking-[-0.06rem] max-w-[34.1875rem]  justify-self-end">
+          <p className="md:text-[3rem] text-2xl  text-text-blue  font-semibold md:leading-15 tracking-[-0.06rem] max-w-136.75  justify-self-end">
             Data-driven insights to optimize
             <span className="text-brand-primary">{" learner experiences"}</span> in real-time.
           </p>
-          <p className="small-header-text text-[#5D5969] max-w-[32.1875rem]  justify-self-end">
+          <p className="small-header-text text-[#5D5969] max-w-128.75  justify-self-end">
             A cloud learning content engine that helps Universities and Schools to make informed
             curriculum-aligned learning content collection decisions using data from students’
             learning behaviors.

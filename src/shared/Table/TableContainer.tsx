@@ -21,7 +21,7 @@ const TableContainer = React.forwardRef<HTMLDivElement, ITableContainerProps>(
       <div
         data-testid="shared-table-container"
         ref={ref}
-        className={`rounded ${ className }`}
+        className={`rounded-sm ${ className }`}
         {...props}
       >
         {children}

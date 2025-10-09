@@ -7,18 +7,18 @@ const Terms = () => {
   return (
     <div className="">
       <LandingHeader />
-      {/* <div className="bg-brand-primary  py-8 text-center text-white text-[0.875rem] leading-[1.5rem]">
+      {/* <div className="bg-brand-primary  py-8 text-center text-white text-[0.875rem] leading-6">
         We’ve recently changed our T&Cs!
       </div> */}
       <div className="md:py-24  pt-4 py-12 md:pl-[6.8rem] px-8 md:pr-24">
         <div className="flex flex- justify-center md:justify-start">
-          <p className="text-brand-primary font-semibold leading-[1.25rem] ">
+          <p className="text-brand-primary font-semibold leading-5 ">
             Current as of 20 Jan 2023
           </p>
         </div>
         <div className="pt-8 pb-4 md;pb-0 flex flex-wrap justify-center md:items-center">
           <div className="md:basis-1/2">
-            <p className="common-text mb-8 font-semibold leading-[3.75rem] -tracking-[0.06rem] ">
+            <p className="common-text mb-8 font-semibold leading-15 -tracking-[0.06rem] ">
               Terms and Conditions
             </p>
             <InputBase className="mb-4" sizes="" fullWidth={false} />
@@ -31,7 +31,7 @@ const Terms = () => {
           </div>
         </div>
         <div className="md:py-24 py-12  md:pr-24">
-          <div className="md:max-w-[45rem]">
+          <div className="md:max-w-180">
             <p className="paragraphs-text">
               The use of Qataloog Service, and your agreement to access or use any of the content
               made available to you by means of the Service, is subject to the following terms and

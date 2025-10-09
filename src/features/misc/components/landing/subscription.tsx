@@ -23,9 +23,9 @@ const LandingSubscription = () => {
   ];
 
   return (
-    <div className="md:pt-[6rem] pt-12 bg-[#F9FAFB] px-8   flex flex-col items-center">
+    <div className="md:pt-24 pt-12 bg-[#F9FAFB] px-8   flex flex-col items-center">
       <div className="text-center pb-6 md:pb-0 ">
-        <h2 className="md:text-[3rem] text-2xl font-semibold leading-[3.75rem] tracking-[-0.05em] ">
+        <h2 className="md:text-[3rem] text-2xl font-semibold leading-15 tracking-[-0.05em] ">
           All <span className="text-brand-primary">{`${"  Content "}`}</span> needs for a little
           subscription
         </h2>
@@ -33,10 +33,10 @@ const LandingSubscription = () => {
           Unlimited access to curriculum-curated content from the leading publishers
         </p>
       </div>
-      <div className="flex flex-col md:flex-row gap-8 px-8 md:pt-[12rem] ">
-        <div className="bg-white shadow-md rounded md:px-6 px-4  py-2 pb-4 md:py-4 flex justify-between flex-col  gap-4 ">
+      <div className="flex flex-col md:flex-row gap-8 px-8 md:pt-48 ">
+        <div className="bg-white shadow-md rounded-sm md:px-6 px-4  py-2 pb-4 md:py-4 flex justify-between flex-col  gap-4 ">
           <div className="flex flex-col gap-4 items-center justify-center">
-            <h2 className="md:text-[3rem] text-2xl  gap-[1rem] font-semibold leading-[] tracking-[-0.05em]">
+            <h2 className="md:text-[3rem] text-2xl  gap-4 font-semibold leading-[] tracking-[-0.05em]">
               $6/month
             </h2>
             <p className="text-text-sub md:text-md text-sm">Billed monthly, cancel any time</p>
@@ -45,12 +45,12 @@ const LandingSubscription = () => {
                 return (
                   <div
                     key={data}
-                    className="flex gap-2 justify-start max-w-[14rem] md:max-w-[21rem]"
+                    className="flex gap-2 justify-start max-w-56 md:max-w-84"
                   >
                     <div className="bg-green-100  w-6 h-6 grid place-items-center rounded-full">
                       <FaCheck />
                     </div>
-                    <p className="md:w-[21.1rem] w-[14rem] text-sm leading-[1.625rem] text-text-sub">
+                    <p className="md:w-[21.1rem] w-56 text-sm leading-6.5 text-text-sub">
                       {data}
                     </p>
                   </div>
@@ -66,8 +66,8 @@ const LandingSubscription = () => {
             Start 7-day free trial
           </Button>
         </div>
-        <div className="bg-white shadow-md rounded md:px-6 px-4 py-2 pb-4 flex flex-col justify-between gap-4 ">
-          <div className="flex flex-col gap-[1rem] items-center">
+        <div className="bg-white shadow-md rounded-sm md:px-6 px-4 py-2 pb-4 flex flex-col justify-between gap-4 ">
+          <div className="flex flex-col gap-4 items-center">
             <h2 className="md:text-[3rem]  text-2xl  font-semibold leading-[] tracking-[-0.05em]">
               $66/year
             </h2>
@@ -80,12 +80,12 @@ const LandingSubscription = () => {
                 return (
                   <div
                     key={data}
-                    className="flex gap-2 justify-start items-center max-w-[18rem] md:max-w-[21rem]"
+                    className="flex gap-2 justify-start items-center max-w-[18rem] md:max-w-84"
                   >
                     <div className="bg-green-100  w-6 h-6 grid place-items-center rounded-full">
                       <FaCheck />
                     </div>
-                    <p className="md:w-[21.1rem] w-[14rem] text-sm leading-[1.625rem] text-text-sub">
+                    <p className="md:w-[21.1rem] w-56 text-sm leading-6.5 text-text-sub">
                       {data}
                     </p>
                   </div>
@@ -104,7 +104,7 @@ const LandingSubscription = () => {
         </div>
       </div>
 
-      <p className="max-w-[39.8rem] pt-[4.1rem] pb-[6rem] text-sm md:text-md text-center">
+      <p className="max-w-[39.8rem] pt-[4.1rem] pb-24 text-sm md:text-md text-center">
         After your free trial, you will auto-enroll in your selected plan.Change or cancel anytime
         during your trial to not be charged.
       </p>

@@ -4,9 +4,9 @@ import { InputBaseProps } from "@/shared/Input/type";
 const variantFn = (variantStyle = "") => {
   switch (variantStyle) {
     case "outlined":
-      return " border-brand-primary rounded border bg-transparent";
+      return " border-brand-primary rounded-sm border bg-transparent";
     case "contained":
-      return "bg-brand-primary rounded";
+      return "bg-brand-primary rounded-sm";
     case "text":
       return " bg-transparent text-text-main";
     default:
@@ -40,7 +40,7 @@ const InputBase = React.forwardRef<HTMLInputElement, InputBaseProps>(
         placeholder:text-slate-400 placeholder:dark:text-white/80
         data-[app-error=true]:border  data-[app-error=true]:border-error-100 
         disabled:cursor-not-allowed disabled:opacity-50 disabled:bg-neutral-bg disabled:border-neutral-border
-        focus:!outline-none `}
+        focus:outline-hidden! `}
           // className={`${classVariable(baseInputVariants({ className, sizes, fullWidth }))}`}
           ref={ref}
           placeholder={placeholder || ""}

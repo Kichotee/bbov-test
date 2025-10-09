@@ -16,12 +16,12 @@ type IProps = {
 export const SolDropDown = ({ showContent }: IProps) => {
   return (
     showContent && (
-      <div className="absolute bg-white top-20 w-full z-[100] shadow-md border-t border-border-primary">
+      <div className="absolute bg-white top-20 w-full z-100 shadow-md border-t border-border-primary">
         <div className="flex justify-evenly  pl-24">
           <div className="flex flex-col py-8  gap-8">
-            <p className="text-[1.25rem]  font-medium leading-[2rem] ">Who is Qataloog for</p>
+            <p className="text-[1.25rem]  font-medium leading-8 ">Who is Qataloog for</p>
             <ul className="grid grid-cols-2 gap-x-2 gap-y-2 grid-rows-3">
-              <li className="pl-2 text-[1rem]  leading-[1.875rem]">
+              <li className="pl-2 text-[1rem]  leading-7.5">
                 <Link to="/teachers" className="flex items-center  gap-2 font-medium">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -41,7 +41,7 @@ export const SolDropDown = ({ showContent }: IProps) => {
                   Teachers, Professors &Instructors
                 </Link>
               </li>
-              <li className="pl-2 text-[1rem]  leading-[1.875rem]">
+              <li className="pl-2 text-[1rem]  leading-7.5">
                 <Link className="flex items-center  gap-2 font-medium" to="/">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -61,7 +61,7 @@ export const SolDropDown = ({ showContent }: IProps) => {
                   University Or College
                 </Link>
               </li>
-              <li className="pl-2 text-[1rem]  leading-[1.875rem]">
+              <li className="pl-2 text-[1rem]  leading-7.5">
                 <Link className="flex items-center  gap-2 font-medium" to="/">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -81,7 +81,7 @@ export const SolDropDown = ({ showContent }: IProps) => {
                   For Publishers
                 </Link>
               </li>
-              <li className="justify-self-start flex gap-2 text-[1rem] col-start-2 row-start-1 font-medium leading-[1.875rem]">
+              <li className="justify-self-start flex gap-2 text-[1rem] col-start-2 row-start-1 font-medium leading-7.5">
                 <Link className="flex items-center  gap-2 font-medium" to="/tvet">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -101,7 +101,7 @@ export const SolDropDown = ({ showContent }: IProps) => {
                   TVET
                 </Link>
               </li>
-              <li className="justify-self-start flex gap-2 text-[1rem] col-start-2 row-start-2 font-medium leading-[1.875rem]">
+              <li className="justify-self-start flex gap-2 text-[1rem] col-start-2 row-start-2 font-medium leading-7.5">
                 <Link className="flex items-center  gap-2 font-medium" to="/">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -124,9 +124,9 @@ export const SolDropDown = ({ showContent }: IProps) => {
             </ul>
           </div>
           <div className=" max-w-[20rem] py-8  flex flex-col  gap-4">
-            <p className="text-[1.25rem]  font-medium leading-[2rem] ">Company</p>
+            <p className="text-[1.25rem]  font-medium leading-8 ">Company</p>
             <ul className="flex flex-col  gap-2">
-              <li className="pl-2 text-[1rem] flex flex-row gap-2  font-medium leading-[1.875rem]">
+              <li className="pl-2 text-[1rem] flex flex-row gap-2  font-medium leading-7.5">
                 <div className="flex gap-2">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -147,12 +147,12 @@ export const SolDropDown = ({ showContent }: IProps) => {
 
                 <span className="-translate-y-2">
                   <Link to="/about">About</Link>
-                  <span className="text-text-sub inline-block text-[0.875rem] text-normal leading-[1.375rem]">
+                  <span className="text-text-sub inline-block text-[0.875rem] text-normal leading-5.5">
                     Learn about our story and our mission statement.
                   </span>
                 </span>
               </li>
-              <li className="pl-2 text-[1rem] flex flex-row gap-2  font-medium leading-[1.875rem]">
+              <li className="pl-2 text-[1rem] flex flex-row gap-2  font-medium leading-7.5">
                 <div className="flex gap-2">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -174,12 +174,12 @@ export const SolDropDown = ({ showContent }: IProps) => {
                   <NavLink to="/press" className="pointer-events-none">
                     Press
                   </NavLink>
-                  <span className="text-text-sub inline-block text-[0.875rem] text-normal leading-[1.375rem]">
+                  <span className="text-text-sub inline-block text-[0.875rem] text-normal leading-5.5">
                     News and writings, press releases, and press resources.
                   </span>
                 </span>
               </li>
-              <li className="pl-2 text-[1rem] flex flex-row gap-2  font-medium leading-[1.875rem]">
+              <li className="pl-2 text-[1rem] flex flex-row gap-2  font-medium leading-7.5">
                 <div className="flex gap-2">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -201,7 +201,7 @@ export const SolDropDown = ({ showContent }: IProps) => {
                 <span className="-translate-y-2">
                   <NavLink to="/careers">Careers</NavLink>
 
-                  <span className="text-text-sub inline-block text-[0.875rem] text-normal leading-[1.375rem]">
+                  <span className="text-text-sub inline-block text-[0.875rem] text-normal leading-5.5">
                     We’re always looking for talented people. Join our team!
                   </span>
                 </span>
@@ -210,7 +210,7 @@ export const SolDropDown = ({ showContent }: IProps) => {
           </div>
 
           <div className=" pl-5 pr-16 py-8 bg-gray-50">
-            <div className="min-w-[17rem] flex flex-col  gap-2">
+            <div className="min-w-68 flex flex-col  gap-2">
               <iframe
                 width="360"
                 height="240"
@@ -220,8 +220,8 @@ export const SolDropDown = ({ showContent }: IProps) => {
                 frameBorder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               />
-              <h4 className="leading-[1.625rem] font-semibold">Watch video</h4>
-              <p className="text-text-sub text-[0.875rem] max-w-[17rem]">
+              <h4 className="leading-6.5 font-semibold">Watch video</h4>
+              <p className="text-text-sub text-[0.875rem] max-w-68">
                 Check out the all new dashboard view. Pages now load faster.
               </p>
               <small className="flex gap-2 text-brand-primary items-center">

@@ -27,11 +27,11 @@ export const DropDown = ({  links, labelStyle, buttonStyle }: DropDownProps) => 
         onClick={() => {
           return setActive(!active);
         }}
-        className={`"font-medium outline-none relative z-50 flex justify-between  gap-2 items-center " ${buttonStyle}`}
+        className={`"font-medium outline-hidden relative z-50 flex justify-between  gap-2 items-center " ${buttonStyle}`}
       >
        <FaEllipsisH/>
       </Popover.Button>
-      <Popover.Panel  className="flex flex-col absolute -top-20 left-10 lg:-top-20 gap-2 lg:gap-4 py-2 lg:w-36 w-24  px-2 z-[1000] dark:bg-[#1d1d1d] dark:border dark:border-slate-600 rounded bg-white shadow lg:-left-24 ">
+      <Popover.Panel  className="flex flex-col absolute -top-20 left-10 lg:-top-20 gap-2 lg:gap-4 py-2 lg:w-36 w-24  px-2 z-1000 dark:bg-neutral-black dark:border dark:border-slate-600 rounded-sm bg-white shadow-sm lg:-left-24 ">
         {/* check if type is sring or  array */}
         {typeof links !== "string" ? (
           links.map((link) => {

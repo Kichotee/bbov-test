@@ -56,13 +56,13 @@ const ModifiedDialog = (props: IModifiedDialog) => {
                   <Dialog.Title className="py-3 px-6 border-b sticky top-0  z-10">
                     <div className="flex justify-between items-center font-semibold">
                       <p className="text-neutral-black dark:text-white/80 flex-1">{title || ""}</p>
-                      <Button onClick={onClose} className="outline-none border border-transparent hover:border-stone-400 duration-200 text-text-main dark:text-white rounded"><BiX/></Button>
+                      <Button onClick={onClose} className="outline-hidden border border-transparent hover:border-stone-400 duration-200 text-text-main dark:text-white rounded-sm"><BiX/></Button>
                     </div>
                   </Dialog.Title>
                 )}
                 <Dialog.Description className="p-6">
                   {description && (
-                    <p className=" text-neutral-bodyText text-sm my-2">{description}</p>
+                    <p className=" text-neutral-body-text text-sm my-2">{description}</p>
                   )}
                   <div>{children}</div>
                 </Dialog.Description>

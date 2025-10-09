@@ -100,14 +100,7 @@ export const DASHBOARD_SIDEBAR_TOOLS_LINKS: SidebarLink = [
     allowedRoles: [0],
     visible: true,
   },
-  {
-    key: "Atlas",
-    label: "Atlas",
-    path: "/dashboard/home/",
-    icon: <CiLocationOn size={18} />,
-    allowedRoles: [0],
-    visible: true,
-  },
+ 
   {
     key: "Location",
     label: "Location",

@@ -14,7 +14,7 @@ const SelectInput = React.forwardRef<HTMLSelectElement, SelectInputProps>(
         </label>
 
         <select
-          className={` border rounded py-1 px-2 text-xs  bg-transparent dark:text-white/80 text-text-sub peer focus:outline-none w-full  ${props.className}`}
+          className={` border rounded-sm py-1 px-2 text-xs  bg-transparent dark:text-white/80 text-text-sub peer focus:outline-hidden w-full  ${props.className}`}
           name={name}
           id={id}
           ref={ref}

@@ -48,20 +48,20 @@ const About = () => {
       <LandingHeader />
       <div className="md:pt-12 pt-4">
         <div className="md:py-24 md:px-24 px-8 py-12 flex flex-col items-center gap-8 ">
-          <small className="bg-brand-primary/50 px-2 font-semibold py-1 rounded">
+          <small className="bg-brand-primary/50 px-2 font-semibold py-1 rounded-sm">
             About Qataloog
           </small>
           <h2 className=" common-text  text-center font-semibold">
             A Place Where Clients and Employees Both Are Valued
             <span className="text-brand-primary">{` Equally!`}</span>
           </h2>
-          <p className="small-header-text max-w-[48rem] text-center">
+          <p className="small-header-text max-w-3xl text-center">
             Our company culture is based on modern ideas, hardworking teammates, and a young
             professional environment where you can grow together with us by learning, exploring new
             technologies, and building great things.
           </p>
         </div>
-        <div className="md:py-24 md:px-24 px-8 py-12  bg-neutral-greyBg">
+        <div className="md:py-24 md:px-24 px-8 py-12  bg-neutral-grey-bg">
           <div className="flex md:flex-row flex-col justify-between gap-x-8 gap-y-8  ">
             <div className="">
               <img src="/Event.png" alt="" className=" max-w-[480px] max-h-[640px] rounded-md" />
@@ -94,7 +94,7 @@ const About = () => {
                 {/* <h2 className=" about-drop-text text-center font-semibold">
                 Our Solution
               </h2>
-              <p className="small-header-text !font-normal !text-[1rem] text-justify">
+              <p className="small-header-text font-normal! text-[1rem]! text-justify">
 
                
               </p> */}
@@ -126,7 +126,7 @@ personalize the education experience. Qataloog needs your partnership to continu
                 {/* <h2 className=" about-drop-text text-center font-semibold">
                 Positive Disruption
               </h2>
-              <p className="small-header-text !font-normal !text-[1rem] text-justify">
+              <p className="small-header-text font-normal! text-[1rem]! text-justify">
 
                 Qataloog uses Algorithms to aggregate and distribute curriculum-aligned learning content for
                 underprivileged students, women and girls to improve their learning outcomes. Disrupting the highly
@@ -169,15 +169,15 @@ personalize the education experience. Qataloog needs your partnership to continu
           everyone to make the world a better place.
         </p>
         <ul className="flex  mt-8 gap-8 justify-center">
-          <li className="small-header-text flex flex-col items-center max-w-[18rem] text-text-sub text-center !text-base font-light">
+          <li className="small-header-text flex flex-col items-center max-w-[18rem] text-text-sub text-center text-base! font-light">
             <FaTrophy size={18} className="text-brand-primary" />
             $586k+ saved in learning content costs since 2020.
           </li>
-          <li className="small-header-text  flex flex-col items-center max-w-[18rem] text-text-sub text-center !text-base font-light">
+          <li className="small-header-text  flex flex-col items-center max-w-[18rem] text-text-sub text-center text-base! font-light">
             <FaTrophy size={18} className="text-brand-primary" />
             42,483 students from 3 countries impacted
           </li>
-          <li className="small-header-text flex flex-col items-center max-w-[18rem] text-text-sub text-center !text-base font-light">
+          <li className="small-header-text flex flex-col items-center max-w-[18rem] text-text-sub text-center text-base! font-light">
             <FaTrophy size={18} className="text-brand-primary" />
             $205k+ earned by independent authors and small publishers
           </li>
