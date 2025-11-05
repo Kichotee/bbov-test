@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 const ProfileView = () => {
   const user = {
-    image: "/timi-3.png",
+    image: "/bojack.avif",
     name: "Katte Perry",
     occupation: "Artist",
     location: "Nigeria",
@@ -16,29 +16,29 @@ const ProfileView = () => {
   };
   
   return (
-    <div className="text-text-main dark:text-white/70">
+    <div className="text-text-main dark:bg-transparent dark:text-white/70">
       <div className="flex flex-col gap-2.5">
         <h2 className="text-[2rem] font-bold leading-[2.40rem]">My Profile</h2>
         {/* <p className="font-light leading-[1.20rem]">Lorem ipsum dolor sit amet consectetur.</p> */}
       </div>
-      <div className="flex flex-col mt-[21px] rounded-2xl  bg-white gap-9 lg:p-8.5  ">
+      <div className="flex flex-col mt-[21px] rounded-2xl dark:bg-transparent bg-white gap-9 lg:p-8.5  ">
         <div className="lg:p-6 p-4 border border-[#c7c7c7]/30 rounded-3xl flex flex-wrap lg:flex-nowrap gap-y-4 justify-between items-center">
           <div className="flex gap-[12px]">
             <img src={user.image} className="w-[80px] h-[80px] object-cover rounded-full" alt="" />
             <div className="flex flex-col gap-3">
               <h2 className="font-bold lg:text-[2rem] text-xl leading-[2.40rem]">{user.name}</h2>
               <ul className="flex gap-2">
-                <li className="bg-[#E68C3F1A] rounded-[8px] py-1.5 px-2.5 text-xs lg:text-[0.875rem] leading-[14.4px]">
+                <li className="bg-brand-primary/40 dark:bg-brand-primary/80 dark:text-neutral-300 text-brand-primary rounded-[8px] py-1.5 px-2.5 text-xs lg:text-[0.875rem] leading-[14.4px]">
                   {user.occupation}
                 </li>
-                <li className="bg-[#E68C3F1A] rounded-[8px] py-1.5 px-2.5 text-xs lg:text-[0.875rem] leading-[14.4px]">
+                <li className="bg-brand-primary/40 text-brand-primary dark:bg-brand-primary/80 dark:text-neutral-300 rounded-[8px] py-1.5 px-2.5 text-xs lg:text-[0.875rem] leading-[14.4px]">
                   {user.location}
                 </li>
               </ul>
             </div>
           </div>
           <Link className="" to="/dashboard/settings">
-            <Button  className="flex gap-3" themeColor="main" variant="contained">
+            <Button  className="flex gap-3" themeColor="primary" variant="contained" >
               <p>Edit Profile</p>
               <svg
                 width="24"
@@ -84,7 +84,7 @@ const ProfileView = () => {
                 <p>Stage Name</p>
               </th>
               <tbody className="pt-3">
-                <p className="my-2"></p>
+               
                 <tr className="*:font-bold ">
                   <td>{user.name}</td>
                   <td>{user.email}</td>

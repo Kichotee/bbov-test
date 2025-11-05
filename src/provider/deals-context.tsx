@@ -20,7 +20,35 @@ export const DealContext = createContext<ProjectsContextProps>({
 });
 
 export const DealsProvider = ({ children }: IChildren) => {
-  const [projects, setProjects] = useState<Projects[]>(JSON.parse(localStorage.getItem("Projects") as string));
+  const [projects, setProjects] = useState<Projects[]>(JSON.parse(localStorage.getItem("Projects") as string) || [
+    {
+      id: 1,
+      product: "Product 1",
+      client: "Client 1",
+      description: "This is a sample description for Product 1",
+      tasks: [],
+      stage: "Lead Generated",
+      created: Date.now() as number,
+    },
+    {
+      id: 2,
+      product: "Product 2",
+      client: "Client 2",
+      description: "This is a sample description for Product 2",
+      tasks: [],
+      stage: "Contacted",
+      created: Date.now() as number,
+    },
+    {
+      id: 3,
+      product: "Product 3",
+      client: "Client 3",
+      description: "This is a sample description for Product 3",
+      tasks: [],
+      stage: "Application Submitted",
+      created: Date.now() as number,
+    }
+  ]);
 
  
 

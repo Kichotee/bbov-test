@@ -26,7 +26,7 @@ const BoardContainer = ({ cards }: IProps) => {
   // const leadGeneratedCards = cards.filter((deal) => {
   //   return deal.stage === "Lead Generated";
   // });
-  const { editDeal } = useDeals();
+  const { editProject } = useDeals();
 
   const [dragState, setDragState] = useState<DragState>({
     cardId: null,
@@ -51,7 +51,7 @@ const BoardContainer = ({ cards }: IProps) => {
       return card.id === cardId;
     });
     if (cardToUpdate && cardToUpdate.stage !== targetBoard) {
-      editDeal({
+      editProject({
         ...cardToUpdate,
         stage: targetBoard,
       });
@@ -111,8 +111,8 @@ const BoardContainer = ({ cards }: IProps) => {
               dragOver={handleDragOver}
               handleDrop={handleDrop}
               title={data}
-              cards={cards.filter((card) => {
-                return card.stage === data;
+              cards={cards?.filter((card) => {
+                return card?.stage === data;
               })}
             />
           );

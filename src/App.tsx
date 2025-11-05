@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import "@/App.css";
 import AppRoutes from "./routes";
 import { AppProvider } from "./provider";
+import "./styles.css";
 import { keepTheme } from "./utils/theme";
 function App() {
   // (AppRoutes())
@@ -14,13 +15,15 @@ function App() {
 
   // useEffect(()=>{
   //   console.log( document.documentElement.classList)
-   
+
   // },[localStorage.getItem("theme")])
   return (
-    <div className="text-text-main  dark:text-white/70  min-h-screen">
-      <AppProvider>
-        <AppRoutes />
-      </AppProvider>
+    <div className="root">
+      <div className="text-text-main  dark:text-white/70  min-h-screen">
+        <AppProvider>
+          <AppRoutes />
+        </AppProvider>
+      </div>
     </div>
   );
 }

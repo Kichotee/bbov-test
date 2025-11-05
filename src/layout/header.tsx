@@ -1,9 +1,10 @@
 /* eslint-disable jsx-a11y/no-static-element-interactions */
 /* eslint-disable jsx-a11y/click-events-have-key-events */
 import React, { useState } from "react";
-import { BiBell, BiX, BiXCircle } from "react-icons/bi";
+import { BiBell,  BiXCircle } from "react-icons/bi";
 import { RxHamburgerMenu } from "react-icons/rx";
 import Avatar from "@/shared/Avatar/Avatar";
+import { useSearch } from "@/hooks/useSearch";
 // import LanguageSwitcher from "@/features/misc/components/languageSwitch";
 import ThemeToggle from "@/shared/theme-switch/light-dark-mode";
 import Sidebar from "./sidebar";
@@ -11,6 +12,8 @@ import { DASHBOARD_SIDEBAR_LINKS, DASHBOARD_SIDEBAR_TOOLS_LINKS } from "./sideba
 import SidebarLink from "./sidebarLink";
 const Header = () => {
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const { searchQuery, handleSearch, isSearching } = useSearch();
+
   return (
     <header className="lg:sticky relative md:px-7 px-2 w-full overflow-hidden z-50 top-0 dark:bg-neutral-black bg-white h-16 base-theme-container flex items-center border-b border-gray-200 justify-between">
       {/* left side */}
@@ -23,16 +26,23 @@ const Header = () => {
         >
           <RxHamburgerMenu />
         </span>
-        <input
-          type="search"
-          className="border-none dark:bg-neutral-black  border-border-primary min-w-[45%] py-2  outline-hidden! px-3 placeholder:dark:text-white/80"
-          placeholder="What are you looking for?"
-        />
+        <div className="relative min-w-[45%]">
+          <input
+            type="search"
+            value={searchQuery}
+            onChange={handleSearch}
+            className="w-full border-none dark:bg-neutral-black bg-gray-50 py-2 outline-none px-3 placeholder:dark:text-white/80 transition-all"
+            placeholder="What are you looking for?"
+          />
+          {isSearching && (
+            <div className="absolute inset-0 bg-black/5 dark:bg-white/5 pointer-events-none" />
+          )}
+        </div>
         <div className="flex gap-3 items-center text-text-sub">
           <ThemeToggle />
           <BiBell />
           <div className="flex gap-2  border-l pl-4 items-center">
-            <Avatar name="John doe" src="/timi-3.png" />
+            <Avatar name="John doe" src="/bojack.avif" />
           </div>
         </div>
       </div>

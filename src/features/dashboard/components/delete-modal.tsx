@@ -2,6 +2,7 @@ import toast from "react-hot-toast";
 import { useSearchParams } from "react-router-dom";
 import { useDeals } from "@/hooks/useDeals";
 import ModifiedDialog from "@/shared/Dialog/ModifiedDialog";
+import Button from "@/shared/Buttons/Button";
 
 type Props = {
   open: boolean;
@@ -9,18 +10,18 @@ type Props = {
 };
 
 export const DeleteDealModal = ({ open, onClose }: Props) => {
-  const { removeDeals, deals } = useDeals();
+  const { removeProject, projects } = useDeals();
 
   const [searchParams] = useSearchParams();
 
-  const deal = deals?.find((x) => {
+  const deal = projects?.find((x) => {
     return x.id == Number(searchParams.get("id")!);
   });
 
   const deleteDeal = () => {
-    removeDeals(deal!);
-    toast.success("Deal deleted")
-    onClose()
+    removeProject(deal!);
+    toast.success("Deal deleted");
+    onClose();
   };
 
   return (
@@ -28,15 +29,13 @@ export const DeleteDealModal = ({ open, onClose }: Props) => {
       onAction={deleteDeal}
       onSeconAction={onClose}
       open={open}
+      openText=" Delete Deal"
       onClose={onClose}
       actionText="Delete deal"
       title="Delete this deal"
       secActionText="Cancel"
     >
-
-        <p className="lg:text-base text-sm text-center">
-            Are you sure you want to delete this deal
-        </p>
+      <p className="lg:text-base text-sm text-center">Are you sure you want to delete this deal</p>
     </ModifiedDialog>
   );
 };

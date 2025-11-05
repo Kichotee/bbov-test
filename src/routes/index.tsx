@@ -32,6 +32,7 @@ export default () => {
         ...route,
         element: (
           <RequireAuth>
+            
             <Layout>{route.element}</Layout>
           </RequireAuth>
         ),

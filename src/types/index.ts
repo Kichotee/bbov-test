@@ -18,6 +18,8 @@ export type ButtonProps = {
 
 export interface IModifiedDialog extends IChildren {
   open: boolean;
+  openText: string |React.ReactNode;
+  toggleOpen?: () => void;
   onClose: () => void;
   onAction?: () => void;
   onSeconAction?: () => void;

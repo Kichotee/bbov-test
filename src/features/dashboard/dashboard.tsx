@@ -13,12 +13,14 @@ import { DropDown } from "@/shared/Dropdown/drop-down";
 import BoardContainer from "./components/board-container";
 import Button from "@/shared/Buttons/Button";
 import { useDeals } from "@/hooks/useDeals";
-import {  Projects } from "@/types";
+import { Projects } from "@/types";
 import { ViewDeal } from "./components/view-deal-modal";
 import { EditDealModal } from "./components/edit-deal-modal";
 import { TypeColumns } from "@/shared/Table/tableInterface";
 import { DeleteDealModal } from "./components/delete-modal";
 import { CreateDeal } from "./components/create-deal-modal";
+import { FaEllipsisH } from "react-icons/fa";
+// import ExampleDialog from "@/shared/Dialog/DialogComponent";
 // import { mostFrequent } from "@/utils/highest-frequency";
 
 interface ColumnProps {
@@ -31,7 +33,6 @@ const Column: React.FC<ColumnProps> = React.memo(({ label, className }: ColumnPr
 
 const Dashboard = () => {
   const location = useLocation();
- 
 
   const columns: TypeColumns<Projects>[] = [
     {
@@ -83,7 +84,7 @@ const Dashboard = () => {
               { href: `${location.pathname}?action=edit&id=${col?.id}`, label: "Edit" },
               { href: `${location.pathname}?action=delete&id=${col?.id}`, label: "Delete" },
             ]}
-            buttonText="action"
+            triggerEl={<FaEllipsisH/>}
           />
         );
       },
@@ -195,24 +196,7 @@ const Dashboard = () => {
                     Boards
                   </h5>
                   <div className="flex items-center">
-                    <Button
-                      onClick={() => {
-                        return setBoard(!board);
-                      }}
-                      className="flex items-center text-xs gap-2 "
-                    >
-                      <div className="grid-cols-1 grid grid-rows-1 duration-200 relative">
-                        <p
-                          className={`col-span-1 absolute duraton-400 ${
-                            board ? "z-0 opacity-0" : "opacity-100 z-30"
-                          }`}
-                        >
-                          Table
-                        </p>
-                        <p className={`col-span-1  ${board ? "opacity-100 z-30" : "z-0 opacity-0"}`}>
-                          Board
-                        </p>
-                      </div>
+                   
                       <Switch
                         checked={board}
                         onClick={() => {
@@ -231,17 +215,17 @@ const Dashboard = () => {
                                 pointer-events-none grid grid-cols-1 grid-rows-1 relative place-items-center bg-white h-[18px] w-[18px] transform rounded-full  shadow-lg ring-0 transition duration-200 ease-in-out`}
                         />
                       </Switch>
-                    </Button>
-                    <Button
-                    themeColor="main"
-                    variant="contained"
-                      onClick={() => {
-                        return setSearchParams({action:"create"})
+                 
+
+                    <CreateDeal
+                      toggleOpen={() => {
+                        return setSearchParams({ action: "create" });
                       }}
-                      className="flex items-center text-xs gap-2 "
-                    >
-                    Add deal
-                    </Button>
+                      open={currentModal == "create"}
+                      onClose={() => {
+                        setSearchParams();
+                      }}
+                    />
                   </div>
                 </div>
                 {board ? (
@@ -258,21 +242,18 @@ const Dashboard = () => {
                 )}
               </div>
             </div>
+         
           </div>
         </div>
       </div>
+      {/* <ExampleDialog/> */}
       <ViewDeal
         open={currentModal == "view"}
         onClose={() => {
           setSearchParams();
         }}
       />
-      <CreateDeal
-        open={currentModal == "create"}
-        onClose={() => {
-          setSearchParams();
-        }}
-      />
+
       <EditDealModal
         open={currentModal === "edit"}
         onClose={() => {
@@ -280,6 +261,8 @@ const Dashboard = () => {
         }}
       />
       <DeleteDealModal
+     
+
         open={currentModal === "delete"}
         onClose={() => {
           setSearchParams();

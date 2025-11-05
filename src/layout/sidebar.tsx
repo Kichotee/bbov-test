@@ -9,7 +9,7 @@ const Sidebar = () => {
         <h4>Axis Travels</h4>
         {/* <img src="/qataloog.png" className="w-1/4 md:w-40" alt="" /> */}
       </div>
-      <div className="py-8 w-full border-b ">
+      <div className="py-8 w-full dark:border-white/20 border-b ">
       <h4 className="px-3.5 text-xs pb-3 dark:text-white/80 text-text-sub uppercase">
           Menu
         </h4>

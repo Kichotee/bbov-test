@@ -27,7 +27,7 @@ const About = () => {
     {
       name: "Timilehin Ogundele",
       position: "Frontend developer",
-      image: "/timi-3.png",
+      image: "/bojack.avif",
       linkedin: "https://www.linkedin.com/in/precious-timilehin-ogundele-166205220/",
     },
     {

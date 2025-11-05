@@ -6,7 +6,7 @@ import { useForm } from "react-hook-form";
 
 import toast from "react-hot-toast";
 import { useDeals } from "@/hooks/useDeals";
-import ModifiedDialog from "@/shared/Dialog/ModifiedDialog";
+import ModifiedDrawer from "@/shared/Drawer/ModifiedDrawer";
 import ControlledOutlineInput from "@/shared/Input/controlledOutlineInput";
 import ModifiedControlledSelect from "@/shared/Select/ControlledSelect";
 import { LeadStatus } from "@/types";
@@ -14,14 +14,15 @@ import { LeadStatus } from "@/types";
 type Props = {
   open: boolean;
   onClose: () => void;
+  toggleOpen?: () => void;
 };
-export const CreateDeal = ({ open, onClose }: Props) => {
-  const { deals, addDeals } = useDeals();
+export const CreateDeal = ({ open, onClose, toggleOpen }: Props) => {
+  const { projects, addProject } = useDeals();
 
-  const products = deals?.map((data) => {
+  const products = projects?.map((data) => {
     return data.product;
   });
-  const clients = deals?.map((data) => {
+  const clients = projects?.map((data) => {
     return data.client;
   });
 
@@ -32,11 +33,12 @@ export const CreateDeal = ({ open, onClose }: Props) => {
   }, [reset]);
 
   const createDeal = () => {
-    addDeals({
+    addProject({
       product: getValues("product") as string,
       client: getValues("client") as string,
       description: getValues("description") as string,
-      stage: "Lead Generated" as LeadStatus,
+      tasks: [],
+      // stage: "Lead Generated" as LeadStatus,
       id: Math.random() * 1000,
       created: Date.now() as number,
     });
@@ -45,7 +47,7 @@ export const CreateDeal = ({ open, onClose }: Props) => {
   };
  
   return (
-    <ModifiedDialog open={open} onClose={onClose} actionText="Add Deal" onAction={createDeal}>
+    <ModifiedDrawer toggleOpen={toggleOpen} openText="Add Deal" open={open} onClose={onClose} actionText="Add Deal" onAction={createDeal}>
       <div className="flex flex-col gap-2 ">
         <ModifiedControlledSelect
           options={[...new Set(products)]?.map((data) => {
@@ -88,6 +90,6 @@ export const CreateDeal = ({ open, onClose }: Props) => {
           label="Pipeline Stage"
         />
       </div>
-    </ModifiedDialog>
+    </ModifiedDrawer>
   );
 };

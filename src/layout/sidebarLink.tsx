@@ -10,25 +10,7 @@ type ModifiedLinkProps = {
   isChildren?: boolean;
 } & LinkProps;
 
-const StyledLink = styled(Link)<ModifiedLinkProps>`
-  display: flex;
-  height: 42px;
-  padding: 0.5rem 1rem 0.5rem 1rem;
-  justify-content: flex-start;
-  align-items: center;
-  &:before {
-    content: ".";
-    position: "absolute";
-    width: 5px;
-    left: 0;
-    top: 0;
-    height: 42px;
-    background-color: #78c2ed;
-    display: ${(prop) => {
-      return prop.isActive ? "block" : "none";
-    }};
-  }
-`;
+
 
 type ILink = {
   key: string;
@@ -44,7 +26,7 @@ type ISidebarProps = {
 function SidebarLink({ link }: ISidebarProps) {
   const { pathname } = useLocation();
   return (
-    <StyledLink
+    <Link
       to={link.path}
       className={` ${
         pathname === link.path
@@ -54,7 +36,7 @@ function SidebarLink({ link }: ISidebarProps) {
     >
       <span className="">{link.icon}</span>
       <span className="  lg:flex">{link.label}</span>
-    </StyledLink>
+    </Link>
   );
 }
 

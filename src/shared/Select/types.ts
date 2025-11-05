@@ -2,7 +2,9 @@ import { type OptionType } from "@/types";
 import { FormHelperTextProps } from "../Input/type";
 
 // eslint-disable-next-line @typescript-eslint/no-empty-interface
-export interface SelectItemProps extends React.OptionHTMLAttributes<HTMLOptionElement> {}
+export interface SelectItemProps extends React.OptionHTMLAttributes<HTMLOptionElement> {
+  // onChange?: (_value: React.ChangeEvent<HTMLOptionElement>) => void;
+}
 export interface SelectProps extends React.HTMLAttributes<HTMLSelectElement> {
   options?: OptionType[];
   children?: React.ReactNode;
